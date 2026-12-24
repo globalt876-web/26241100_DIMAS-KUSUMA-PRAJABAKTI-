@@ -1,0 +1,14 @@
+=== SISTEM PENILAIAN MAHASISWA ===
+Masukkan nama mahasiswa: Dimas Kusuma Prajabakti
+Masukkan NIM: 26241100
+Masukkan nilai tugas: 85
+Masukkan nilai UTS: 80
+Masukkan nilai UAS: 90
+
+=== HASIL PENILAIAN ===
+Nama       : Dimas Kusuma Prajabakti
+NIM        : 26241100
+Rata-rata  : 85.0
+Komparasi  : True
+Boolean    : True
+Status     : LULUS
